@@ -1,3 +1,3 @@
 Welcome to the JAERO wiki!
 
-Add some pages to help others out.
+Sign in and add some pages to help others out.
