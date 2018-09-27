@@ -5,7 +5,7 @@ Rasmus Has been kind enough to document how he got JAERO working on a raspberry 
 > First a bit of explanation on how the hardware is setup, i use a 2.4m C-Band dish with a C1W-PLL LNBF from Titanium Satellite. The LNBF gets powered by a DVBSky S960 USB receiver that runs through a 2way splitter where one side lets the power from the S960 run through to the LNBF and the other side, where only the signal runs through, to the SDR.
 I made a little ilustration to explain it better:
 >
-> ![cbandpisetup](../assets/cbandpisetup.png)
+> ![cbandpisetup](assets/cbandpisetup.png)
 >
 >A bit on the software side, i use DVBlast to activate the DVB-S receiver so that it sends 14v to the LNBF, GQRX for receiving the audio and JAERO to decode the audio. Dump1090 is used for ADS-B decoding and lastly Virtual Radar Server is used to create a a merged feed to get both sources to show on the same map.
 >
