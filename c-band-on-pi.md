@@ -24,8 +24,8 @@ I made a little ilustration to explain it better:
 >cd JAERO/bin && ./JAERO
 >```
 >
->![2018-09-22-161618_1280x720_scrot](../assets/2018-09-22-161618_1280x720_scrot.png)
+>![2018-09-22-161618_1280x720_scrot](assets/2018-09-22-161618_1280x720_scrot.png)
 >
->![Screenshot_2018-09-22_18-10-08](../assets/Screenshot_2018-09-22_18-10-08.png)
+>![Screenshot_2018-09-22_18-10-08](assets/Screenshot_2018-09-22_18-10-08.png)
 
 JAERO can also be compiled on the pie itself. You would have to install things like qmake, qt-base, gcc, libcorrect And other bits and pieces. However, once you've done that compiling procedure is typing `qmake` `make`. I have noticed the current version 1.0.4.7 needs a bit of changing of the .pro file to get it to compile properly on Linux; it's missing a couple of lines.
