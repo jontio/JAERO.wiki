@@ -15,8 +15,6 @@ There are different types of Classic Aero, the main difference being speed. JAER
 
 ### User Documentation
 
-*[Running Multiple Instances](https://github.com/jontio/JAERO/wiki/Multiple-copies-of-JAERO)
-<br>
-*[JAERO Settings Window](https://github.com/jontio/JAERO/wiki/Settings)
-<br>
-*[Virtual Audio Cables | Piping Audio to JAERO](https://github.com/jontio/JAERO/wiki/Virtual-Audio-Cables)
+* [Running Multiple Instances](https://github.com/jontio/JAERO/wiki/Multiple-copies-of-JAERO)
+* [JAERO Settings Window](https://github.com/jontio/JAERO/wiki/Settings)
+* [Virtual Audio Cables | Piping Audio to JAERO](https://github.com/jontio/JAERO/wiki/Virtual-Audio-Cables)
