@@ -1,1 +1,0 @@
-I’ve made it so you can start JAERO with an optional command to specify settings name. This means if you want two instances of JAERO that don’t compete you can start one as usual (“JAERO.exe”) and the other one as say “JAERO.exe –s dish2”. I suggest you make a couple of shortcut icons with different names and change the target names to match the settings you want to use.
