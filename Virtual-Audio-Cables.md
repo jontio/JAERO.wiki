@@ -16,4 +16,4 @@ With an SDR application you're going to need a virtual audio cable. There are a 
 
 ## For Linux
 
-*To be added
+If you have PulseAudio installed, then typing `pacmd load-module module-null-sink sink_name=Virtual_Sink sink_properties=device.description=Virtual_Sink` from the command line will create a virtual cable. Most Linux OSes seem to use PulseAudio these days.
